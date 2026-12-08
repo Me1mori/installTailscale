@@ -233,7 +233,7 @@ if [ -n "$LOGIN_URL" ]; then
     open_browser "$LOGIN_URL"
 
     echo
-    echo -e "  ${W}Inicia sesión con:${NC}  ${C}raspberrymorilannoc@gmail.com${NC}"
+    echo -e "  ${W}Inicia sesión con:${NC} "
     echo
 
     # Esperar a que el usuario complete el login (hasta 3 minutos)
@@ -284,9 +284,5 @@ echo
 
 if [ -n "$TS_IP" ] && [ "$TS_IP" != "no asignada" ]; then
     echo -e "  ${G}Una vez conectado puedes acceder a:${NC}"
-    echo -e "  ${D}│${NC}  ${W}Archivos  ${NC}  ${C}smb://me1mori@100.110.49.10${NC}"
-    echo -e "  ${D}│${NC}  ${W}Jellyfin  ${NC}  ${C}http://100.110.49.10:8096${NC}"
-    echo -e "  ${D}│${NC}  ${W}Panel     ${NC}  ${C}http://100.110.49.10:9090${NC}"
-    echo -e "  ${D}│${NC}  ${W}SSH       ${NC}  ${C}ssh me1mori@100.110.49.10${NC}"
     echo
 fi
