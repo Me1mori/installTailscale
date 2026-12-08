@@ -281,7 +281,3 @@ else
 fi
 echo -e "  ${D}└────────────────────────────────────────────────┘${NC}"
 echo
-
-if [ -n "$TS_IP" ] && [ "$TS_IP" != "no asignada" ]; then
-    echo
-fi
