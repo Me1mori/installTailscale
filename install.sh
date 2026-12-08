@@ -283,6 +283,5 @@ echo -e "  ${D}└────────────────────�
 echo
 
 if [ -n "$TS_IP" ] && [ "$TS_IP" != "no asignada" ]; then
-    echo -e "  ${G}Una vez conectado puedes acceder a:${NC}"
     echo
 fi
